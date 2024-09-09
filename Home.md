@@ -8,6 +8,7 @@
 
 **Target Users and Scope**
 > **Target:** Small to medium-sized business owners with limited digital presence.
+
 > **Scope:**
 > 1. Manage products, sales, and customer interactions.
 > 2. Basic AI features like sales forecasting, automated customer support, and inventory management alerts.
