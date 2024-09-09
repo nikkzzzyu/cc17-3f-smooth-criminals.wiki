@@ -19,7 +19,7 @@
 **SMART Goals**
 > - **Specific:** Digitize business processes and provide AI automation to improve operations.
 > - **Measurable:** Track active users, sales increases, and AI feature usage.
-> - **Achievable: **Intuitive and simple design for accessibility.
+> - **Achievable:** Intuitive and simple design for accessibility.
 > - **Relevant:** Directly supports SDG 8’s focus on entrepreneurship and economic growth.
 > - **Time-bound:** Development will occur over 3 months with key milestones every 1 week. `
 
