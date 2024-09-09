@@ -17,11 +17,11 @@
 > We chose SDG 8 because it encourages economic growth and innovation. Many small businesses lack access to digital tools, especially in developing regions. Our app empowers them to scale operations and reach broader audiences.
 
 **SMART Goals**
-> ``Specific: Digitize business processes and provide AI automation to improve operations.
-> ``Measurable: Track active users, sales increases, and AI feature usage.
-> ``Achievable: Intuitive and simple design for accessibility.
-> ``Relevant: Directly supports SDG 8’s focus on entrepreneurship and economic growth.
-> ``Time-bound: Development will occur over 3 months with key milestones every 1 week. `
+> - **Specific:** Digitize business processes and provide AI automation to improve operations.
+> - **Measurable:** Track active users, sales increases, and AI feature usage.
+> - **Achievable: **Intuitive and simple design for accessibility.
+> - **Relevant:** Directly supports SDG 8’s focus on entrepreneurship and economic growth.
+> - **Time-bound:** Development will occur over 3 months with key milestones every 1 week. `
 
 **Key Features (User Stories)**
 > 1. As a shop owner, I should be able to register my business with basic details. 
